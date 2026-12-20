@@ -1,6 +1,6 @@
 # MKComic — Modern Comic Web Reader & Studio Architecture
 
-> **Live Demo:** https://read-mkcomic.pages.dev  
+> **Live Demo:** 
 > **Edition:** Public Showcase (Frontend Reader & Architecture Reference)
 
 MKComic is a high-performance, zero-cost static web comic platform built for **Manga, Manhwa (Webtoon), Manhua, and Vietnamese Original Comics**, powered by **Cloudflare Pages** and **Supabase**.
