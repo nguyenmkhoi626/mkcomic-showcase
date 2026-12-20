@@ -1,0 +1,38 @@
+{
+  "site_name": "MKComic",
+  "site_tagline": "Manga · Manhwa · Manhua · Truyện Việt",
+  "webp_quality": 82,
+  "max_page_width": 1600,
+  "cover_max_width": 480,
+  "supabase_url": "https://YOUR_PROJECT.supabase.co",
+  "supabase_anon_key": "YOUR_SUPABASE_PUBLISHABLE_ANON_KEY",
+  "categories": [
+    {
+      "id": "manga",
+      "label": "Manga",
+      "desc": "Truyện tranh Nhật Bản"
+    },
+    {
+      "id": "manhwa",
+      "label": "Manhwa",
+      "desc": "Webtoon & Truyện tranh Hàn Quốc"
+    },
+    {
+      "id": "manhua",
+      "label": "Manhua",
+      "desc": "Truyện tranh Trung Quốc"
+    },
+    {
+      "id": "truyen_viet",
+      "label": "Truyện Việt",
+      "desc": "Sáng tác bởi tác giả Việt Nam"
+    }
+  ],
+  "maintenance": {
+    "enabled": false,
+    "title": "MKComic đang nâng cấp hệ thống",
+    "message": "Chúng tôi đang cập nhật chap mới. Mong bạn quay lại sau ít phút!",
+    "eta": "Dự kiến mở lại sớm",
+    "bypass_key": "CHANGE_ME"
+  }
+}

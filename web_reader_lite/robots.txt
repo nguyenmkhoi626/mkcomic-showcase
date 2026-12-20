@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /media/
+
+User-agent: HTTrack
+Disallow: /
+
+User-agent: WebCopier
+Disallow: /
+
+User-agent: Scrapy
+Disallow: /
