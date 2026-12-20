@@ -1,6 +1,6 @@
 # MKComic — Zero-Cost Static Manga & Webtoon Reader Architecture
 
-> **Live Demo:** https://...
+> **Live Demo:** https://...( Hiden )
 > **Edition:** Public Showcase (Frontend Reader, SQL Schemas & Learning Reference)
 
 **MKComic** is a lightweight, zero-cost static web comic platform built for **Manga, Manhwa (Webtoon), Manhua, and Vietnamese Original Comics** using **Vanilla HTML/CSS/JS + Cloudflare Pages + Supabase**.
